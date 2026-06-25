@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">MedReminder</string>
+    <string name="hint_medicine_name">Enter Medicine Name</string>
+    <string name="btn_set_reminder">Set Reminder</string>
+</resources>
